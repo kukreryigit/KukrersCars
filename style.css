@@ -1,0 +1,611 @@
+body {
+   font-family: Arial, sans-serif;
+   margin: 0;
+   padding: 0;
+   background-color: #f4f4f4;
+}
+
+.dealer-header {
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+   padding: 20px 40px;
+   box-sizing: border-box;
+   z-index: 10;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dealer-header .logo h2 {
+    color: #fff;
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+.dealer-nav {
+    display: flex;
+    gap: 24px;
+}
+
+.dealer-nav a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.dealer-nav a:hover {
+    color: #ffffff;
+}
+
+.header-center {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.explore-link {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.explore-link:hover {
+    color: #ffffff;
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    height: 580px;
+    background-color: #111111;
+    background-image: url('hero-car.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+    margin: 0;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1;
+}  
+.hero-title {
+    position: absolute;
+    top: 110px;
+    left: 40px;
+    z-index: 2;
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.hero-subtitle {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    z-index: 2;
+    margin: 0;
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+body,
+.hero-title,
+.hero-subtitle {
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+@keyframes delayedFadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.hero-title {
+    opacity: 0;
+    animation: delayedFadeIn 0.8s ease forwards;
+    animation-delay: 1s;
+}
+
+.hero-subtitle {
+    opacity: 0;
+    animation: delayedFadeIn 0.8s ease forwards;
+    animation-delay: 1.2s;
+}
+
+.cars-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 150px 40px 60px;
+}
+
+.cars-header {
+    margin-bottom: 36px;
+}
+
+.cars-header h1 {
+    margin: 0 0 8px;
+    font-size: 36px;
+    font-weight: 800;
+    color: #111111;
+}
+
+.cars-header p {
+    margin: 0;
+    color: #555555;
+    font-size: 16px;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.car-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.car-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    height: auto;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.car-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.car-meta {
+    font-size: 13px;
+    font-weight: 700;
+    color: #666666;
+    letter-spacing: 0.8px;
+}
+
+.car-body h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #111111;
+}
+
+.car-desc {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #444444;
+    flex: 1;
+}
+
+.car-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 14px;
+    border-top: 1px solid #eeeeee;
+}
+
+.car-price {
+    font-size: 18px;
+    color: #111111;
+}
+
+.car-btn {
+    background-color: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.car-btn:hover {
+    background-color: #333333;
+}
+
+.brands-strip {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 44px 40px 64px;
+    box-sizing: border-box;
+}
+
+.brands-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.brands-title {
+    display: block;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    color: #111111;
+}
+
+.brands-subtitle {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #666666;
+}
+
+.brands-header a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    border-bottom: 1px solid #111111;
+    padding-bottom: 2px;
+    white-space: nowrap;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.brand-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 76px;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    border-radius: 6px;
+    color: #111111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.brand-tile:hover {
+    border-color: #111111;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 960px) {
+    .cars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .cars-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.cart-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 150px 40px 64px;
+    box-sizing: border-box;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.cart-header h1 {
+    margin: 0 0 6px;
+    font-size: 34px;
+    font-weight: 800;
+    color: #111111;
+}
+
+.cart-header p {
+    margin: 0;
+    color: #555555;
+}
+
+.cart-back-link {
+    color: #111111;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    border-bottom: 1px solid #111111;
+    padding-bottom: 2px;
+}
+
+.cart-empty {
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    padding: 48px 28px;
+    text-align: center;
+}
+
+.cart-empty h2 {
+    margin: 0 0 8px;
+    color: #111111;
+}
+
+.cart-empty p {
+    margin: 0 0 22px;
+    color: #555555;
+}
+
+.cart-layout {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 28px;
+    align-items: start;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 150px 1fr auto;
+    gap: 20px;
+    align-items: center;
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    padding: 16px;
+}
+
+.cart-thumb {
+    width: 150px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.cart-item-info h2 {
+    margin: 4px 0;
+    font-size: 20px;
+    color: #111111;
+}
+
+.cart-unit-price {
+    margin: 0;
+    font-size: 14px;
+    color: #666666;
+}
+
+.cart-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.qty-form {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #d4d4d4;
+}
+
+.qty-btn {
+    width: 32px;
+    height: 32px;
+    border: 0;
+    background-color: #f4f4f4;
+    color: #111111;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.qty-value {
+    min-width: 34px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.cart-line-total {
+    font-size: 17px;
+    color: #111111;
+}
+
+.cart-remove-btn {
+    border: 0;
+    background: transparent;
+    color: #666666;
+    font-size: 13px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.cart-summary {
+    background-color: #ffffff;
+    border: 1px solid #e2e2e2;
+    padding: 24px;
+}
+
+.cart-summary h2 {
+    margin: 0 0 18px;
+    font-size: 20px;
+    color: #111111;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #333333;
+}
+
+.summary-total {
+    padding-top: 14px;
+    border-top: 1px solid #e5e5e5;
+    margin-bottom: 22px;
+    font-size: 18px;
+}
+
+.cart-checkout-btn {
+    display: block;
+    text-align: center;
+    background-color: #111111;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.clear-cart-form {
+    margin-top: 10px;
+}
+
+.cart-clear-btn {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #cccccc;
+    background-color: #ffffff;
+    color: #333333;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        grid-template-columns: 1fr;
+        align-items: start;
+    }
+
+    .cart-thumb {
+        width: 100%;
+    }
+
+    .cart-controls {
+        align-items: flex-start;
+    }
+}
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #111111;
+}
+
+.brand-mark {
+    display: block;
+    flex-shrink: 0;
+    color: #4a4f55;
+    transition: color 0.25s ease;
+}
+
+.brand-logo:hover .brand-mark {
+    color: #6b7280;
+}
+
+.brand-text {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #111111;
+}
+
+/* Ana sayfadaki hero görseli üzerinde açık metalik kontrast */
+.dealer-header.hero-overlay .brand-logo {
+    color: #ffffff;
+}
+
+.dealer-header.hero-overlay .brand-mark {
+    color: #e5e7eb;
+}
+
+.dealer-header.hero-overlay .brand-logo:hover .brand-mark {
+    color: #ffffff;
+}
+
+.dealer-header.hero-overlay .brand-text {
+    color: #ffffff;
+}
+html, body {
+    min-height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+.site-footer {
+    flex-shrink: 0;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 40px 28px;
+    border-top: 1px solid #e2e2e2;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+    font-size: 12px;
+    color: #666666;
+    letter-spacing: 0.4px;
+}
